@@ -11,6 +11,7 @@ dependencies = [
     "jupyter>=1.1.1",
     "lab>=8.11",
     "pandas>=3.1.1",
+    "tabulate>=0.10.0",
 ]
 
 [project.scripts]
