@@ -1,9 +1,12 @@
-def plot_against_time(df, y=None):
+import matplotlib.pyplot as plt
+
+def plot_against_time(df, y=None, hlines={}):
     time = "Time (s)"
     if y is None:
         y = df.columns.drop(time).tolist()
     
     df.plot(x=time, y=y)
-    plt.axhline(y=343, color="red", linestyle=":", label="Speed of sound (m/s)")
+    for val, label in hlines.items():
+        plt.axhline(y=val, color="red", linestyle=":", label=label)
     plt.legend()
     plt.show()
