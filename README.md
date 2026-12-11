@@ -11,6 +11,8 @@ _Note_: relies on `uv` package manager.
 
 # Data
 
-Sim data exported from OpenRocket is stored in the `data` directory. The parser assumes default settings, with all fields included.
+Sim data exported from OpenRocket is stored in the `data` directory. The low wind sim export has winds of 2m/s while the high wind sim has windows of 8m/s. Both export files are launched at 8 degrees of vertical - although we should include one launches at 4 degrees off vertical. Both within the DTEG margin of error for launch angle.
+
+The parser assumes default formatting settings, with all fields included.
 
 Parameters of interest can be tweaked in the `src/irec_27_calc/params.py` file. These include things like component dimensions and file names.
